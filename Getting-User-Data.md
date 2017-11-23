@@ -12,7 +12,7 @@ Parameters | Type | Description
 uid | String | user id
 
 ### Response
-parameters | Type | Description
+Parameters | Type | Description
 --- | --- | ---
 firstname | String | first name of the user
 lastname | String | last name of the user
