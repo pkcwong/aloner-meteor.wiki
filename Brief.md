@@ -1,4 +1,4 @@
-# Server
+## Server
 The server is run on Meteor.js, with routing implemented with iron:router.
 
 ## Request Format
