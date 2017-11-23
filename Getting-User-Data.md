@@ -18,9 +18,9 @@ Parameters | Type | Description
 --- | --- | ---
 ```
 {
-    _id,
     firstname,
-    lastname
+    lastname,
+    _id
 }
 ```
 
