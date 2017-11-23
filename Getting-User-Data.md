@@ -9,7 +9,7 @@ This api allows developers to fetch public user data from Firestore.
 ### Request
 ```
 {
-    uid
+    uid    // user id
 }
 ```
 
@@ -18,9 +18,9 @@ Parameters | Type | Description
 --- | --- | ---
 ```
 {
-    firstname,
-    lastname,
-    _id
+    firstname,    // first name of user
+    lastname,    // last name of user
+    _id    // _id of document
 }
 ```
 
