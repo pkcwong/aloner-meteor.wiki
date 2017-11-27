@@ -12,6 +12,7 @@ This api allows clients to receive broadcast messages starting from a timestamp.
 ### Request
 ```
 {
+    method: send,
     createdAt    // lower bound timestamp of message dump, exclusive
 }
 ```
@@ -33,7 +34,8 @@ This api allows clients to receive broadcast messages starting from a timestamp.
 Request
 ```
 {
-   'createdAt': '1511423183'
+    'method': 'send',
+    'createdAt': '1511423183'
 }
 ```
 Response
@@ -64,6 +66,7 @@ This api allows clients to send messages.
 ### Request
 ```
 {
+    method: send,
     token,    // client authentication token
     text    // message text
 }
@@ -79,6 +82,7 @@ This api allows clients to send messages.
 Request
 ```
 {
+    'method': 'send',
     'token': 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1MTQwMTg3ODQsInYiOjAsImQiOnsidWlkIjoia2F0byJ9LCJpYXQiOjE1MTE0MjY3ODR9.DZxlwyJ7aJguvpoFN9wtFsAfGWADHR5haL4vVEKgIKg'
     'text': 'hello'
 }
