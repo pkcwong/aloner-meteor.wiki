@@ -14,8 +14,6 @@ This api allows developers to fetch public user data from Firestore.
 ```
 
 ### Response
-Parameters | Type | Description
---- | --- | ---
 ```
 {
     firstname,    // first name of user
