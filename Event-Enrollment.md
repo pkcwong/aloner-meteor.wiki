@@ -35,7 +35,7 @@ Parameter | Description
 token | Firebase auth token
 
 ## Enroll into event
-This API enrolls a user into an event. Note that event owners are automatically enrolled by default.
+This API toggles a user's enrollment confirmation status. Note that event owners are automatically enrolled by default.
 
 ### Request
 ```
