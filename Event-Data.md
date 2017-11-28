@@ -60,6 +60,13 @@ This api allows developers to fetch specific event data from Firestore.
         start,    // start time
         end    // end time
     },
+    enrollment: [
+        {
+            uid,    // uid of enrolled user
+            confirmed,    // user has joined event
+            approved    // user approved by event owner
+        }
+    ]
     _id    // _id of document
 }
 ```
@@ -83,6 +90,13 @@ Response
         "end": 1511928000000,
         "start":1511949600000
     },
+    "enrollment": [
+        {
+            "uid": "vhGIVxsPDEQvY9qP0mGUrK0q9Zn1",
+            "confirmed": true,
+            "approved": true
+        }
+    ]
     "_id":"CVDJvIBSB1CxopxivX34"
 }
 ```
