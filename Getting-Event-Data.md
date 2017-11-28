@@ -87,7 +87,7 @@ Response
 }
 ```
 
-## Fetching event data
+## Fetching event data based on category
 This api allows developers to fetch event data based on category.
 
 ### Request
