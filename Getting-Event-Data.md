@@ -112,7 +112,8 @@ This api allows developers to fetch event data based on category.
 Request
 ```
 {
-    'method': 'dump'
+    'method': 'category',
+    'category': 'sport'
 }
 ```
 Response
