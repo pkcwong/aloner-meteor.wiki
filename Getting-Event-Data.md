@@ -69,7 +69,8 @@ This api allows developers to fetch specific event data from Firestore.
 Request
 ```
 {
-    'method': 'query'
+    method: 'query',
+    _id    // event id
 }
 ```
 Response
