@@ -45,19 +45,23 @@ This api allows developers to fetch specific event data from Firestore.
 ### Request
 ```
 {
-    method: query
+    method: query,
+    _id    // event id
 }
 ```
 
 ### Response
 ```
-[
-    {
-        owner,    // owner uid
-        description,    // description text
-        _id    // _id of document
-    }
-]
+{
+    owner,    // owner uid
+    description,    // description text
+    location,    // location text
+    time: {
+        start,    // start time
+        end    // end time
+    },
+    _id    // _id of document
+}
 ```
 
 ### Sample
@@ -70,11 +74,14 @@ Request
 ```
 Response
 ```
-[
-    {
-        'owner': '2ftp6lEIvaOdLQo1O238VNwO6yC2',
-        'description': 'Test Event',
-        '_id': 'CVDJvIBSB1CxopxivX34'
-    }
-]
+{
+    "owner": "vhGIVxsPDEQvY9qP0mGUrK0q9Zn1",
+    "description": "Test Event",
+    "location": "HKUST Library",
+    "time": {
+        "end": 1511928000000,
+        "start":1511949600000
+    },
+    "_id":"CVDJvIBSB1CxopxivX34"
+}
 ```
