@@ -29,3 +29,32 @@ Content-Type: application/json
 ```
 {}
 ```
+### Remarks
+Parameter | Description
+--- | ---
+token | Firebase auth token
+
+## Enroll into event
+This API enrolls a user into an event. Note that event owners are automatically enrolled by default.
+
+### Request
+```
+POST /api/events HTTP/1.1
+Host: aloner-meteor.herokuapp.com
+Content-Type: application/json
+
+{
+    'method': 'enroll',
+    'token': <TOKEN>,
+    '_id': <_ID>
+}
+```
+### Response
+```
+{}
+```
+### Remarks
+Parameter | Description
+--- | ---
+token | Firebase auth token
+_id | event id
