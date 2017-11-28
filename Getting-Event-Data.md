@@ -86,3 +86,40 @@ Response
     "_id":"CVDJvIBSB1CxopxivX34"
 }
 ```
+
+## Fetching event data
+This api allows developers to fetch event data based on category.
+
+### Request
+```
+{
+    method: 'category',
+    category    // event category
+}
+```
+
+### Response
+```
+[
+    {
+        _id    // _id of document
+    }
+]
+```
+
+### Sample
+
+Request
+```
+{
+    'method': 'dump'
+}
+```
+Response
+```
+[
+    {
+        '_id': 'CVDJvIBSB1CxopxivX34'
+    }
+]
+```
